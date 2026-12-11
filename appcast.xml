@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Écrit par scripts/release.sh (dépôt Lautobus/Cinosh) depuis releases/*.md : modifier ces
+     fichiers-là, pas celui-ci. Chaque Cinosh installé lit cette adresse une fois par jour. -->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Cinosh</title>
+    <link>https://lautobus.github.io/cinosh-updates</link>
+    <description>Les nouvelles versions de Cinosh.</description>
+    <language>fr</language>
+  </channel>
+</rss>
